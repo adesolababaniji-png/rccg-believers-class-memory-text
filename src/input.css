@@ -21,7 +21,7 @@
     }
 
     main#introduction {
-        @apply lg:my-28 my-10 text-center border-t-5 border-b-5 rounded-sm shadow-lg
+        @apply md:my-28 my-10 text-center border-t-5 border-b-5 rounded-sm shadow-lg
     }
 
     main#introduction h2{
@@ -29,7 +29,7 @@
     }
 
     main#content {
-        @apply lg:my-28 my-10
+        @apply md:my-28 my-10
     }
 
     #btn-start {
