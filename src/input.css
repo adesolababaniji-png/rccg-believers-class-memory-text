@@ -114,4 +114,9 @@
     #study11, #study12, #study16 {
          @apply lg:mt-42 mt-46
     }
+
+    body {
+        background-color: red !important;
+        color: white !important;
+    }
 }

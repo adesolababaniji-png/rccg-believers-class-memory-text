@@ -464,6 +464,10 @@
       margin-top: calc(var(--spacing) * 42);
     }
   }
+  body {
+    background-color: red !important;
+    color: white !important;
+  }
 }
 @property --tw-border-style {
   syntax: "*";
