@@ -2,6 +2,18 @@
 @source "../**/*.php";
 @source "../**/*.html";
 
+:root {
+    --color-green-50: #F0FDF4;
+    --color-green-100: #DCFCE7;
+    --color-green-600: #00A63E;
+    --color-green-700: #008236;
+    --color-green-800: #016630;
+    --color-green-900: #0D542B;
+    --color-green-950: #032E15;
+    --color-emerald-900: #004F3B;
+    --color-gray-400: #99A1AF;
+}
+
 /* @custom-variant dark (&:where(.dark, .dark *)); */
 @layer {
     body {
