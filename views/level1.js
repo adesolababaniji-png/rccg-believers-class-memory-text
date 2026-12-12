@@ -10,8 +10,8 @@ const topicH3 = document.querySelectorAll("#topic h3");
 const textH3 = document.querySelectorAll("#text h3");
 const quoteP = document.querySelectorAll("#quote p");
 
-const topicInput = document.querySelectorAll("#topic input");
-const textInput = document.querySelectorAll("#text input");
+const topicTextArea = document.querySelectorAll("#topic textarea");
+const textTextArea = document.querySelectorAll("#text textarea");
 const quoteTextArea = document.querySelectorAll("#quote textarea");
 
 const topicButton = document.querySelectorAll("#topic #confirm-btn");
@@ -29,7 +29,7 @@ const write = document.querySelectorAll("#write");
 
 console.log(
     // buttons, topicH3, textH3, quoteP, 
-    // topicInput, textInput, quoteTextArea,
+    // topicTextArea, textTextArea, quoteTextArea,
     // topicButton, textButton, quoteButton,
     topicClearBtn, textClearBtn, quoteClearBtn
 );
@@ -151,8 +151,8 @@ function topicConfirm() {
                 topicH3.classList.remove("hidden");
             });
 
-            topicInput.forEach(topicInput => {
-                topicInput.classList.remove("hidden");
+            topicTextArea.forEach(topicTextArea => {
+                topicTextArea.classList.remove("hidden");
             });
         });
     }   
@@ -170,8 +170,8 @@ function textConfirm() {
             textH3.forEach(textH3 => {
                 textH3.classList.remove("hidden");
             });
-            textInput.forEach(textInput => {
-                textInput.classList.remove("hidden");
+            textTextArea.forEach(textTextArea => {
+                textTextArea.classList.remove("hidden");
             });
         });
     }
@@ -202,7 +202,7 @@ topicClear();
 function topicClear() {
     for (let i = 0; i < topicClearBtn.length; i++) {
         topicClearBtn[i].addEventListener("click", () => {
-            topicInput[i].value = " ";
+            topicTextArea[i].value = " ";
         });  
     }   
 }
@@ -212,7 +212,7 @@ textClear();
 function textClear() {
     for (let i = 0; i < textClearBtn.length; i++) {
         textClearBtn[i].addEventListener("click", () => {
-            textInput[i].value = " ";
+            textTextArea[i].value = " ";
         });  
     }   
 }
