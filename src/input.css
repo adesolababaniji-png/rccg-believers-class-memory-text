@@ -21,11 +21,15 @@
     }
 
     main#introduction {
-        @apply lg:my-28 my-45 text-center border-t-5 border-b-5 rounded-sm shadow-lg
+        @apply lg:my-28 my-10 text-center border-t-5 border-b-5 rounded-sm shadow-lg
     }
 
     main#introduction h2{
         @apply lg:text-8xl text-6xl
+    }
+
+    main#content {
+        @apply lg:my-28 my-10
     }
 
     #btn-start {
@@ -53,7 +57,7 @@
     }
 
     section {
-        @apply my-2 p-3 text-center bg-green-50 border-t-5 border-b-5 rounded-sm shadow-lg
+        @apply p-3 text-center bg-green-50 border-t-5 border-b-5 rounded-sm shadow-lg
     }
 
     h2 {
@@ -99,7 +103,7 @@
     }
 
     /* View Adjustments */
-    #study1, #study2, #study6_1, #study9, #study15_1, #study20, #study21 {
+    /* #study1, #study2, #study6_1, #study9, #study15_1, #study20, #study21 {
         @apply lg:mt-25 mt-40
     }
 
@@ -125,5 +129,5 @@
 
     #study11, #study12, #study16 {
          @apply lg:mt-42 mt-46
-    }
+    } */
 }

@@ -214,7 +214,7 @@
     background-color: var(--color-green-50);
   }
   main#introduction {
-    margin-block: calc(var(--spacing) * 45);
+    margin-block: calc(var(--spacing) * 10);
     border-radius: var(--radius-sm);
     border-top-style: var(--tw-border-style);
     border-top-width: 5px;
@@ -233,6 +233,12 @@
     @media (width >= 64rem) {
       font-size: var(--text-8xl);
       line-height: var(--tw-leading, var(--text-8xl--line-height));
+    }
+  }
+  main#content {
+    margin-block: calc(var(--spacing) * 10);
+    @media (width >= 64rem) {
+      margin-block: calc(var(--spacing) * 28);
     }
   }
   #btn-start {
@@ -295,7 +301,6 @@
     }
   }
   section {
-    margin-block: calc(var(--spacing) * 2);
     border-radius: var(--radius-sm);
     border-top-style: var(--tw-border-style);
     border-top-width: 5px;
@@ -432,48 +437,6 @@
   }
   button:active, #challenge a:active {
     background-color: var(--color-green-600);
-  }
-  #study1, #study2, #study6_1, #study9, #study15_1, #study20, #study21 {
-    margin-top: calc(var(--spacing) * 40);
-    @media (width >= 64rem) {
-      margin-top: calc(var(--spacing) * 25);
-    }
-  }
-  #study3, #study13, #study15_2 {
-    margin-top: calc(var(--spacing) * 46);
-    @media (width >= 64rem) {
-      margin-top: calc(var(--spacing) * 35);
-    }
-  }
-  #study4 {
-    margin-top: calc(var(--spacing) * 30);
-    @media (width >= 64rem) {
-      margin-top: calc(var(--spacing) * 17);
-    }
-  }
-  #study5, #study7, #study10, #study14, #study17, #study18, #study19 {
-    margin-top: calc(var(--spacing) * 42);
-    @media (width >= 64rem) {
-      margin-top: calc(var(--spacing) * 30);
-    }
-  }
-  #study6_2 {
-    margin-top: calc(var(--spacing) * 34);
-    @media (width >= 64rem) {
-      margin-top: calc(var(--spacing) * 18);
-    }
-  }
-  #study8 {
-    margin-top: calc(var(--spacing) * 46);
-    @media (width >= 64rem) {
-      margin-top: calc(var(--spacing) * 35);
-    }
-  }
-  #study11, #study12, #study16 {
-    margin-top: calc(var(--spacing) * 46);
-    @media (width >= 64rem) {
-      margin-top: calc(var(--spacing) * 42);
-    }
   }
 }
 @property --tw-border-style {
