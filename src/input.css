@@ -1,0 +1,117 @@
+@import "tailwindcss";
+@source "../**/*.php";
+@source "../**/*.html";
+
+/* @custom-variant dark (&:where(.dark, .dark *)); */
+@layer {
+    body {
+        @apply h-[80dvh] bg-green-50
+    }
+
+    main#introduction {
+        @apply lg:my-28 my-45 text-center border-t-5 border-b-5 rounded-sm shadow-lg
+    }
+
+    main#introduction h2{
+        @apply lg:text-8xl text-6xl
+    }
+
+    #btn-start {
+        @apply text-center my-3.5 
+    }
+
+    #recall {
+        @apply text-center
+    }
+
+    .time-out {
+        @apply text-center text-9xl lg:my-25 capitalize border-0
+    }
+
+    .btn-start {
+        @apply rounded-full px-15 py-15 border-0 bg-green-900 shadow-sm hover:shadow-md shadow-emerald-900
+    }
+
+    main {
+        @apply lg:mx-50 mx-2.5 
+    }
+
+    h1 {
+        @apply lg:text-3xl font-bold py-1 bg-green-700 text-center text-green-950 fixed w-full top-0
+    }
+
+    section {
+        @apply my-2 p-3 text-center bg-green-50 border-t-5 border-b-5 rounded-sm shadow-lg
+    }
+
+    h2 {
+        @apply uppercase lg:text-5xl sm:text-4xl text-3xl font-extrabold text-green-800 
+    }
+
+    h3 {
+        @apply uppercase lg:text-5xl sm:text-4xl text-3xl font-bold 
+    }
+
+    p {
+        @apply lg:text-5xl sm:text-4xl text-3xl italic
+    }
+
+    h2, h3, p {
+        @apply border-t-2 border-b-2 my-0.5
+    }
+
+    input, textarea {
+        @apply border border-green-800 rounded-sm shadow-md w-full text-center text-2xl px-3 my-5 bg-green-100
+    }
+
+    span {
+        @apply font-bold
+    }
+
+    #buttons, #challenge {
+        @apply text-center bg-gray-400 md:bg-green-50 fixed w-full bottom-0  md:bottom-2
+        py-0.5
+    }
+
+    button, #challenge a {
+        @apply bg-green-800 md:px-5 px-1.5 md:py-2 py-0.5 md:mx-0.5 -mx-1 md:my-0 my-0.5 
+        md:border-0 border-l-2 border-r-2 md:rounded-lg rounded-sm cursor-pointer text-lg font-bold
+    }
+
+    button:hover, #challenge a:hover {
+        @apply bg-green-700
+    }
+
+    button:active, #challenge a:active {
+        @apply bg-green-600
+    }
+
+    /* View Adjustments */
+    #study1, #study2, #study6_1, #study9, #study15_1, #study20, #study21 {
+        @apply lg:mt-25 mt-40
+    }
+
+    #study3, #study13, #study15_2 {
+        @apply lg:mt-35 mt-46
+    }
+
+    #study4 {
+        @apply lg:mt-17 mt-30
+    }
+
+    #study5, #study7, #study10, #study14, #study17, #study18, #study19 {
+        @apply lg:mt-30 mt-42
+    }
+
+    #study6_2 {
+        @apply lg:mt-18 mt-34
+    }
+
+    #study8 {
+        @apply lg:mt-35 mt-46
+    }
+
+    #study11, #study12, #study16 {
+         @apply lg:mt-42 mt-46
+    }
+}
